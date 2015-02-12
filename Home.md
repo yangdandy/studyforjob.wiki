@@ -1,7 +1,7 @@
 # Java
-## JVM
+### JVM
 [자바 바이트코드(Java Bytecode)](http://flowonweb.com/post/29756735269/java-bytecode)
-## Garbage Collection
+### Garbage Collection
 * [JVM의 Garbage Collection] (http://stunstun.tistory.com/143)
 * [NAVER 개발자 블로그](http://helloworld.naver.com/helloworld/textyle/1329)
 * [Garbage Collection 특징 / 대상 / 유형 등](http://www.jpstory.net/2013/12/garbage-collection-in-java/)
