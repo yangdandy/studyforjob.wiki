@@ -7,4 +7,5 @@
 * [Garbage Collection 특징 / 대상 / 유형 등](http://www.jpstory.net/2013/12/garbage-collection-in-java/)
 
 
-### 자바 Primitive Type과 Boxed Primitives 둘 중 무엇을 사용할까?[자바 Primitive Type과 Boxed Primitives 둘 중 무엇을 사용할까?](http://www.jpstory.net/category/java/page/5/)
+### Primitive Type과 Boxed Primitives
+[자바 Primitive Type과 Boxed Primitives 둘 중 무엇을 사용할까?](http://www.jpstory.net/category/java/page/5/)
