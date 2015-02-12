@@ -11,7 +11,6 @@
 [자바 Primitive Type과 Boxed Primitives 둘 중 무엇을 사용할까?](http://www.jpstory.net/category/java/page/5/)
 
 
-
-
-[코딩습관 - NullPointerException을 예방하는 방법](http://www.jpstory.net/category/java/page/2/)
-[코딩 노하우 - 자바에서 올바르게 URL주소를 인코딩 하는 방법?](http://www.jpstory.net/category/java/page/4/)
+### 코딩 노하우
+* [NullPointerException을 예방하는 방법](http://www.jpstory.net/category/java/page/2/)
+* [자바에서 올바르게 URL주소를 인코딩 하는 방법](http://www.jpstory.net/category/java/page/4/)
