@@ -5,3 +5,6 @@
 * [JVM의 Garbage Collection] (http://stunstun.tistory.com/143)
 * [NAVER 개발자 블로그](http://helloworld.naver.com/helloworld/textyle/1329)
 * [Garbage Collection 특징 / 대상 / 유형 등](http://www.jpstory.net/2013/12/garbage-collection-in-java/)
+
+
+### 자바 Primitive Type과 Boxed Primitives 둘 중 무엇을 사용할까?[자바 Primitive Type과 Boxed Primitives 둘 중 무엇을 사용할까?](http://www.jpstory.net/category/java/page/5/)
