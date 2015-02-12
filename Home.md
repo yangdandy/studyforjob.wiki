@@ -9,3 +9,8 @@
 
 ### Primitive Type과 Boxed Primitives
 [자바 Primitive Type과 Boxed Primitives 둘 중 무엇을 사용할까?](http://www.jpstory.net/category/java/page/5/)
+
+
+
+
+[코딩습관 - NullPointerException을 예방하는 방법](http://www.jpstory.net/category/java/page/2/)
