@@ -14,3 +14,4 @@
 
 
 [코딩습관 - NullPointerException을 예방하는 방법](http://www.jpstory.net/category/java/page/2/)
+[코딩 노하우 - 자바에서 올바르게 URL주소를 인코딩 하는 방법?](http://www.jpstory.net/category/java/page/4/)
