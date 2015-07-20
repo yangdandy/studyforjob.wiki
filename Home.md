@@ -14,3 +14,7 @@
 ### 코딩 노하우
 * [NullPointerException을 예방하는 방법](http://www.jpstory.net/category/java/page/2/)
 * [자바에서 올바르게 URL주소를 인코딩 하는 방법](http://www.jpstory.net/category/java/page/4/)
+
+
+### Java MVC Application
+* [Simple Example](http://shulgadim.blogspot.kr/2012/01/model-view-controller-mvc-pattern_13.html)
