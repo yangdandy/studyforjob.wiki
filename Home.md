@@ -6,6 +6,7 @@
 * [char[] to String](http://akpil.tistory.com/entry/char-string)
 * [set](http://examples.javacodegeeks.com/core-java/util/set/java-set-example/)
 * [static class 사용 오류](http://blog.daum.net/_blog/BlogTypeView.do?blogid=0NhTQ&articleno=251)
+* [절대값](http://blog.naver.com/zzangkk91/70167913853)
 
 ### JVM
 [자바 바이트코드(Java Bytecode)](http://flowonweb.com/post/29756735269/java-bytecode)
